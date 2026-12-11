@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package packagerversion="1.8.1" version="2.0" xmlns="http://pear.php.net/dtd/package-2.0" xmlns:tasks="http://pear.php.net/dtd/tasks-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pear.php.net/dtd/tasks-1.0
+    http://pear.php.net/dtd/tasks-1.0.xsd
+    http://pear.php.net/dtd/package-2.0
+    http://pear.php.net/dtd/package-2.0.xsd">
+ <name>Ethna</name>
+ <channel>pear.ethna.jp</channel>
+ <summary>Ethna PHP Framework Package</summary>
+ <description>Ethna Web Application Framework</description>
+ <lead>
+  <name>Masaki Fujimoto</name>
+  <user>fujimoto</user>
+  <email>fujimoto@php.net</email>
+  <active>yes</active>
+ </lead>
+ <lead>
+  <name>halt feits</name>
+  <user>halt</user>
+  <email>halt.feits@gmail.com</email>
+  <active>yes</active>
+ </lead>
+ <lead>
+  <name>Keita Arai</name>
+  <user>cocoitiban</user>
+  <email>cocoiti@comio.info</email>
+  <active>yes</active>
+ </lead>
+ <lead>
+  <name>ICHII Takashi</name>
+  <user>ichii386</user>
+  <email>ichii386@schweetheart.jp</email>
+  <active>yes</active>
+ </lead>
+ <date>2026-12-11</date>
+ <time>23:49:29</time>
+ <version>
+  <release>2.3.8</release>
+  <api>2.3.8</api>
+ </version>
+ <stability>
+  <release>stable</release>
+  <api>stable</api>
+ </stability>
+ <license uri="http://www.opensource.org/licenses/bsd-license.php">The BSD License</license>
+ <notes>
+Ethna PHP Web Application Framework
+ </notes>
+ <contents>
+  <dir baseinstalldir="Ethna" name="/">
+   <file baseinstalldir="/" md5sum="05811530c7b6a76f48c7ee290e5ba95a" name="bin/ethna.bat" role="script">
+    <tasks:replace from="@PEAR-DIR@" to="php_dir" type="pear-config" />
+    <tasks:replace from="@PHP-BIN@" to="bin_dir" type="pear-config" />
+   </file>
+   <file baseinstalldir="/" md5sum="81b2225d274b1c3b6cc88bbdb16573a3" name="bin/ethna.sh" role="script">
+    <tasks:replace from="@PHP-BINARY@" to="php_bin" type="pear-config" />
+    <tasks:replace from="@PEAR-DIR@" to="php_dir" type="pear-config" />
+    <tasks:replace from="@PHP-BIN@" to="bin_dir" type="pear-config" />
+   </file>
+   <file baseinstalldir="Ethna" md5sum="fae9bd68a55cb776ee818bdd8b35e827" name="bin/ethna_handle.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4d473a03e507be4d3866a877aaf80dc1" name="bin/ethna_run_test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="fafe26f3a8da9cab19bc6e42b8de61c7" name="bin/ethna_run_test.sh" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e57bb2b7e9b9df4e9479af6b946e83ac" name="class/Ethna_ActionClass.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b9b21ae9bdd7865e5a0253bf6ef62f0d" name="class/Ethna_ActionError.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="11ce25e6d7bf66f4333cad1fbdb1a2d3" name="class/Ethna_ActionForm.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f1c0c4edbc02d27e70fa85d3186a6070" name="class/Ethna_AppManager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a75e768fa895163111eaef0e9f770dae" name="class/Ethna_AppObject.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="af9fc02ef9d350244f3544ec544b2dbc" name="class/Ethna_AppSearchObject.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="40e241169d4a13a28913dc2970db225b" name="class/Ethna_AppSQL.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a1f440e589b4f3aad247814ca8b66790" name="class/Ethna_Backend.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="1715c49fd81d6eed497cb52cefcaae68" name="class/Ethna_CacheManager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a908b6870b4c0fa948b6480d65f7cd16" name="class/Ethna_ClassFactory.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="66d5562732550217d871d31359072385" name="class/Ethna_Config.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="57344c1fa0262265522888494f7fccab" name="class/Ethna_Controller.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="ce6cb37727b5cd7621c8c2d13da5a636" name="class/Ethna_DB.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="c2c0bfa2fa524c91340e90f26f644ccf" name="class/Ethna_Error.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b8cba87e8a8d89052797a194e5f928e1" name="class/Ethna_Filter.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b584f13c2bdb7fbfb78bb4b83332b684" name="class/Ethna_Generator.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="1f251b41b530484e1b3bcacd3f876044" name="class/Ethna_Handle.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9d9194654e0cfda37452a94bd53c4b2b" name="class/Ethna_I18N.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="8c3e5ad4ed6551ef807c3a254785ce1b" name="class/Ethna_InfoManager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e652d2ec95ddf3e1e5b65cb7cac92861" name="class/Ethna_Logger.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f84dde854a414ef181bb5e570ec12f79" name="class/Ethna_MailSender.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="20b54d233fb1a73ddf07b43b8fa7c858" name="class/Ethna_PearWrapper.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4592e75936ad41316f31a55eddafd33d" name="class/Ethna_Plugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9ebfbebf10d83628e6f04235388638f7" name="class/Ethna_Renderer.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="64e7f06fe19412c94b09da1a4ecbfc6f" name="class/Ethna_Session.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="01b9df49b2048dc84cb5826c95d78525" name="class/Ethna_SmartyPlugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="d90e9c561c7fcc9e67914d5bbc238985" name="class/Ethna_UnitTestCase.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e44d07a3075067e4a3e2ab4bf5ab1020" name="class/Ethna_UnitTestManager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="bf9f65d678993a6a32e973d187b167f3" name="class/Ethna_UnitTestReporter.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="09710d04c58b8330c7f42b567c579b3c" name="class/Ethna_UrlHandler.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f494e2909e8636b32cdfac3c353932c6" name="class/Ethna_Util.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9431ebe51a255603fc48b2bfde0622c1" name="class/Ethna_ViewClass.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="70531de6e2b651f95a2546a58b329db3" name="class/Action/Ethna_Action_Info.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="7c25d5465d8cb6a84ea9b8a0db4ea1bf" name="class/Action/Ethna_Action_UnitTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f98e726d2d2a84bad9a5a7404430517a" name="class/CLI/Ethna_CLI_ActionClass.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e0cb03fcc6f56a4a43271fc5d1454871" name="class/DB/Ethna_DB_ADOdb.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="bd353b8fb0f78324ba6c694225f4b6c3" name="class/DB/Ethna_DB_Creole.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e419a5d9436772ea69af66d522856df2" name="class/DB/Ethna_DB_PEAR.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="5d4f42bc97eea3fc64b6772651337913" name="class/Plugin/Ethna_Plugin_Cachemanager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="44eeb5714a75f1f2d478c3a7072b277b" name="class/Plugin/Ethna_Plugin_Csrf.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="83fd25e35eeea70631fb14dcdf1ef922" name="class/Plugin/Ethna_Plugin_Filter.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="12d9b69b76a63ef4b7605a6d5dcf0015" name="class/Plugin/Ethna_Plugin_Generator.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="470e6d567ae7aa5adce2ee66fa18b3df" name="class/Plugin/Ethna_Plugin_Handle.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="6b089a76590dcf1a40f57ad7f1f2b514" name="class/Plugin/Ethna_Plugin_Logwriter.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="56ce1e6b91e591c3b769c06dceb46824" name="class/Plugin/Ethna_Plugin_Urlhandler.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b94a7f826521a44a3f0bdc4a8c4e6d33" name="class/Plugin/Ethna_Plugin_Validator.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0dac435eef747688148e1afb8bc5c0b6" name="class/Plugin/Cachemanager/Ethna_Plugin_Cachemanager_Localfile.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="28db8e3824e26f175afaa92533eebcd8" name="class/Plugin/Cachemanager/Ethna_Plugin_Cachemanager_Memcache.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f5f67177b80a1d7bbc8e0d576e403804" name="class/Plugin/Csrf/Ethna_Plugin_Csrf_Session.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="082ee77e4a3e9168c7f2599709bdf8d2" name="class/Plugin/Generator/Ethna_Plugin_Generator_Action.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="542781c54b1703f53bf1840f95bcb67f" name="class/Plugin/Generator/Ethna_Plugin_Generator_ActionTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="3623253144ca98c4a39604f1315dfd00" name="class/Plugin/Generator/Ethna_Plugin_Generator_AppManager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="dba93d40716b018166ace8c3f4486c7a" name="class/Plugin/Generator/Ethna_Plugin_Generator_AppObject.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="108e3a72150f1cdeee81a91dc43e2d8c" name="class/Plugin/Generator/Ethna_Plugin_Generator_EntryPoint.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="ff28e2d715d1c005b553f3fc1b6fa0f1" name="class/Plugin/Generator/Ethna_Plugin_Generator_Plugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9060613ffbe3fecab4b2e9951666f860" name="class/Plugin/Generator/Ethna_Plugin_Generator_Project.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="052bd0dbe9c6051df75645792231145d" name="class/Plugin/Generator/Ethna_Plugin_Generator_Template.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a98dd49a7ea10cb478606d4d9c8e5b17" name="class/Plugin/Generator/Ethna_Plugin_Generator_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="22b5439a88b8586b8f49f1bb7066c235" name="class/Plugin/Generator/Ethna_Plugin_Generator_View.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="db0f3fd68b389cf2efeda900d0d76283" name="class/Plugin/Generator/Ethna_Plugin_Generator_ViewTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="bd8e8c7b440bb835ff86534b3948ee1b" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddAction.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="685cb7a64aef15babce2b539f12741f2" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddActionTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="afdbe4a88bf4a4e488879e48a9c8ee13" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddAppManager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0ac98d9b283f5d03ffaa3b68a51247d3" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddAppObject.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="11c840586fcddb4c798f80c5a7a8535c" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddEntryPoint.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9303f938663d60785974121edc8861c7" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddProject.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="eb6212c247df0273898d51a01ff8f1af" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddTemplate.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a44d28c4af76f48c0152ba353a848360" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4fb90e7903dc65f8a6374847410fae4b" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddView.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="17bbcc939cc19c3ee988f25c4beb7494" name="class/Plugin/Handle/Ethna_Plugin_Handle_AddViewTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f90777609f0d3b92bd8be547841a2907" name="class/Plugin/Handle/Ethna_Plugin_Handle_ChannelUpdate.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="5f5041ef5cf00479990d238e9a041cec" name="class/Plugin/Handle/Ethna_Plugin_Handle_ClearCache.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="fc9aca091f04ac75ae138544abe1d591" name="class/Plugin/Handle/Ethna_Plugin_Handle_InfoPlugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="2dbf803a279b0ff8e65093a35a2402ab" name="class/Plugin/Handle/Ethna_Plugin_Handle_InstallPlugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4fe7251320db2e0550b33d77343402e4" name="class/Plugin/Handle/Ethna_Plugin_Handle_ListPlugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="42f690c8bb1f3f12c7e6fa009c706f4b" name="class/Plugin/Handle/Ethna_Plugin_Handle_MakePluginPackage.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="847eb581474bdbcf43cc8f0866cb198c" name="class/Plugin/Handle/Ethna_Plugin_Handle_PearLocal.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9a8b41ff4f2a8b319addec8f2f7f29cf" name="class/Plugin/Handle/Ethna_Plugin_Handle_UninstallPlugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="bd5f40f331f63c4a0dc363bc4a6d40a6" name="class/Plugin/Handle/Ethna_Plugin_Handle_UpgradePlugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0e448e17109c6e65277f8dcb0b60d1ea" name="class/Plugin/Logwriter/Ethna_Plugin_Logwriter_Alertmail.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="397d16118c08830a03d38334469fc308" name="class/Plugin/Logwriter/Ethna_Plugin_Logwriter_Default.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="8d3393202709f32b08d05ecc0c4377d3" name="class/Plugin/Logwriter/Ethna_Plugin_Logwriter_Echo.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="fc5175c99c81317e27e277768916ab37" name="class/Plugin/Logwriter/Ethna_Plugin_Logwriter_File.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="c2583dd54dcc36e968567ddace65fc4e" name="class/Plugin/Logwriter/Ethna_Plugin_Logwriter_Syslog.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="9736fc42408057cee635aa8d1871c661" name="class/Plugin/Validator/Ethna_Plugin_Validator_Custom.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0845e659074a71483a4aa64a0adae58e" name="class/Plugin/Validator/Ethna_Plugin_Validator_File.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="747487b7a518b0f7420e60625d56ee0a" name="class/Plugin/Validator/Ethna_Plugin_Validator_Max.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="ac277fc7f3a70c0c73f5507cdbcefb79" name="class/Plugin/Validator/Ethna_Plugin_Validator_Mbregexp.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a2e95f2d4768d8dd27f0867494627b22" name="class/Plugin/Validator/Ethna_Plugin_Validator_Min.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="63c6c58e9112abd6235567e4b9e35f3d" name="class/Plugin/Validator/Ethna_Plugin_Validator_Regexp.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="d34b11b76354f7882e0a383a52d78d6f" name="class/Plugin/Validator/Ethna_Plugin_Validator_Required.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="874ca39ca9762c22cd0e114ecd45f9fe" name="class/Plugin/Validator/Ethna_Plugin_Validator_Type.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="3e5c64904b636933531d8e081b0a5054" name="class/Renderer/Ethna_Renderer_Rhaco.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="2b280b7badfae628aa6ca964e611fe89" name="class/Renderer/Ethna_Renderer_Smarty.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="fe83122180e4bc4bd96f3e79aa23fcd4" name="class/SOAP/Ethna_SOAP_ActionForm.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="211f4ddf568b87d069cf0108139c5c2a" name="class/SOAP/Ethna_SOAP_Gateway.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="1a7442a0a3fa90a755585eb94e66e8b5" name="class/SOAP/Ethna_SOAP_GatewayGenerator.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="c4330c6f71231cbee3bb0b2e0d28697d" name="class/SOAP/Ethna_SOAP_Util.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="ae209c4c4081414d76cee7544316f9a6" name="class/SOAP/Ethna_SOAP_WsdlGenerator.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4f956cb66b0c393cd9ec2aeec21ecc92" name="class/View/Ethna_View_Info.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="c4d0d50036f3feef85e5e118c65172a1" name="class/View/Ethna_View_List.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="09bbaa13dacd79b58c4209fd16c93b3d" name="class/View/Ethna_View_UnitTest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b6ac31721c71081e05bbab88ba6f2e3e" name="misc/sample_package.ini" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4af1cd273837dccbfa1aa1baf09fde59" name="misc/sample_plugin.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="05e5650b30454c89c07e08570ac6d3c9" name="misc/_ethna" role="php" />
+   <file baseinstalldir="Ethna" md5sum="7b17b468225d6a3ad57798184dd6e1ee" name="skel/app.action.default.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="efa456130680a7f3c36b9761f3e7031e" name="skel/app.actionclass.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="65b9b143cbdf3f3030a7d3ea881496dd" name="skel/app.actionform.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="11b821998111cadf42a5589ef3edde2e" name="skel/app.controller.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="98712b414bb09b8a0c7a3900c18c51c8" name="skel/app.error.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="c51927e93b31ad1bd6e7f2699be4a792" name="skel/app.plugin.filter.default.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="927f973f5c9d3aed6e8c6b5faefb729d" name="skel/app.unittest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="536c7911c2d429ecff54ccbe5820f964" name="skel/app.url_handler.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4b5c619878182af90714bd67a48509b6" name="skel/app.view.default.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="83e1bb3b1a7be408c4bc6ffb90916ae2" name="skel/app.viewclass.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="5b38709cb74779294a74b953f1127380" name="skel/dot.ethna" role="php" />
+   <file baseinstalldir="Ethna" md5sum="bf4b25a01dcda36a46def4ebbca3175d" name="skel/etc.ini.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="5a15b9a735f9f42626c680af193a73a4" name="skel/skel.action.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="6af0270f121f3000b998fb68136deeed" name="skel/skel.action_cli.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="3d0b12f403ca01ea45734f1a0861cd1e" name="skel/skel.action_test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f781277e9eb5a033c9595663efe188ac" name="skel/skel.action_xmlrpc.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="44fcc1704fbb62dc8de00524d4e035ed" name="skel/skel.app_manager.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e6e0c3ae2ff9887d66c44c257824386d" name="skel/skel.app_object.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a0e1cf5b49d555cde7aace37fd9c885a" name="skel/skel.entry_cli.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="3c6d69989742c4a14ce094b55d6e1a11" name="skel/skel.entry_www.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="1e5f6d4016df8855ab0b1d224f54a860" name="skel/skel.template.tpl" role="php" />
+   <file baseinstalldir="Ethna" md5sum="fcf8ab26cf21a1c64e87993699d99472" name="skel/skel.test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="8442086757547322eff597caf06497c2" name="skel/skel.view.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="44b48c8a02115c281a0d6de1713bd063" name="skel/skel.view_test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f9d8f3b1d180e3b894a399d65d9f8810" name="skel/template.index.tpl" role="php" />
+   <file baseinstalldir="Ethna" md5sum="989b215460089337250498f2279371ba" name="skel/www.css.ethna.css" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0aba99546670d40a7468a06dd36a4e3a" name="skel/www.index.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="21304a9297114e7a84ac86b4afbb8fad" name="skel/www.info.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="28e1196a2def26603fb0a956f9a4a0a1" name="skel/www.unittest.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="c8dbbbc25ba3c9fd306fe77236f33760" name="skel/www.xmlrpc.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="2c352c17836283e7409ead56da0d9c6d" name="test/Ethna_ActionError_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0d1f8624ee8c2278909b6582d441ed5d" name="test/Ethna_ActionForm_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="1eec3a50cadfeceb73596b0dfa8faf8f" name="test/Ethna_Config_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="4c9a1e1dc9a5bb3e3435ee00324cd4d4" name="test/Ethna_Controller_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="835395df783c29117ca69510dd7f8415" name="test/Ethna_Logger_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="ad058d5aac8fe1224268a08b1094fa29" name="test/Ethna_Plugin_Cachemanager_Localfile_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b75c63e268882ecc92e616b3eea8ef35" name="test/Ethna_Plugin_Csrf_Session_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="50e27de30e18aec1e56f01d833168d4a" name="test/Ethna_Plugin_Logwriter_Echo_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="739d201bbb94f71d4e3117d36d815247" name="test/Ethna_Plugin_Logwriter_File_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="592c3b8a469492e520621ee7046e8c1a" name="test/Ethna_Plugin_Validator_Custom_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a02384a435e1f70984f444163e328bea" name="test/Ethna_Plugin_Validator_Max_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="983c4c2bc8c41237b8e8f4f485a80551" name="test/Ethna_Plugin_Validator_Min_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="a466d49ba98fb45d87e62f16501c2f50" name="test/Ethna_Plugin_Validator_Regexp_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="081649712decc7130f48bc761e326365" name="test/Ethna_Plugin_Validator_Required_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="97bc6485f3bab99b6a6eb5409ef639f0" name="test/Ethna_Plugin_Validator_Type_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="b2a3ff9986e3dba6b19876d76694a406" name="test/Ethna_SmartyPlugin_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="442c09dc28d383a8ac0903b6c6d81f36" name="test/Ethna_UnitTestBase.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="ffcba690371d0f744a1b706a991f830e" name="test/Ethna_UrlHandler_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="e0d3c1392d875c6e836135b388007325" name="test/Ethna_Util_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="feea131f6cbf1fef0f09fa23a881da9b" name="test/Ethna_ViewClass_Test.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="f8d47c86ea4fb91bfb7e23be116f42a4" name="test/run_test.stdin.txt" role="php" />
+   <file baseinstalldir="Ethna" md5sum="7ff9e0ad012e1cd4040940174fea8f59" name="test/TextDetailReporter.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="7d197c0e16efa96865bbd0d4eb0348c7" name="tpl/info.tpl" role="php" />
+   <file baseinstalldir="Ethna" md5sum="0f2f819b0bc59cc108e4bfc047a10a9a" name="tpl/unittest.tpl" role="php" />
+   <file baseinstalldir="Ethna" md5sum="11d54c01aaff5d629c540bdd4b027ead" name="CHANGES" role="php" />
+   <file baseinstalldir="Ethna" md5sum="7f01445ae4e2154e9df0bf022842bd67" name="Ethna.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="5756bc9f250066ac2bad8b15e82c0984" name="LICENSE" role="php" />
+   <file baseinstalldir="Ethna" md5sum="46c99133eacb6c5c5c4cfeeabfc08490" name="README" role="php" />
+  </dir>
+ </contents>
+ <dependencies>
+  <required>
+   <php>
+    <min>4.1.0</min>
+   </php>
+   <pearinstaller>
+    <min>1.3.5</min>
+   </pearinstaller>
+  </required>
+  <optional>
+   <package>
+    <name>DB</name>
+    <channel>pear.php.net</channel>
+   </package>
+   <package>
+    <name>Smarty</name>
+    <channel>pear.ethna.jp</channel>
+   </package>
+   <package>
+    <name>simpletest</name>
+    <channel>pear.ethna.jp</channel>
+   </package>
+  </optional>
+ </dependencies>
+ <phprelease>
+  <installconditions>
+   <os>
+    <name>windows</name>
+   </os>
+  </installconditions>
+  <filelist>
+   <install as="ethna.bat" name="bin/ethna.bat" />
+   <ignore name="bin/ethna.sh" />
+  </filelist>
+ </phprelease>
+ <phprelease>
+  <filelist>
+   <install as="ethna" name="bin/ethna.sh" />
+   <ignore name="bin/ethna.bat" />
+  </filelist>
+ </phprelease>
+ <changelog>
+  <release>
+   <version>
+    <release>2.3.8</release>
+    <api>2.3.8</api>
+   </version>
+   <stability>
+    <release>stable</release>
+    <api>stable</api>
+   </stability>
+   <date>2026-12-11</date>
+   <license uri="http://www.opensource.org/licenses/bsd-license.php">The BSD License</license>
+   <notes>
+PHP 7.4 support
+   </notes>
+  </release>
+  <release>
+   <version>
+    <release>2.3.7</release>
+    <api>2.3.7</api>
+   </version>
+   <stability>
+    <release>stable</release>
+    <api>stable</api>
+   </stability>
+   <date>2009-06-15</date>
+   <license uri="http://www.opensource.org/licenses/bsd-license.php">The BSD License</license>
+   <notes>
+Ethna PHP Web Application Framework
+   </notes>
+  </release>
+ </changelog>
+</package>
