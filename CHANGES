@@ -1,5 +1,12 @@
 * 変更点一覧
 
+** 2.3.9
+
+*** features
+
+- PDO互換ラッパー Ethna_DB_PDO を追加 (PEAR DBの代替。DSNはPEAR DB形式のまま使用可能)
+-- アプリ側コントローラのクラス定義で 'db' => 'Ethna_DB_PDO' と指定して切り替え
+
 ** 2.3.8
 
 *** features

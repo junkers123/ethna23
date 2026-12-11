@@ -34,8 +34,8 @@
  <date>2026-12-11</date>
  <time>23:49:29</time>
  <version>
-  <release>2.3.8</release>
-  <api>2.3.8</api>
+  <release>2.3.9</release>
+  <api>2.3.9</api>
  </version>
  <stability>
   <release>stable</release>
@@ -97,6 +97,7 @@ Ethna PHP Web Application Framework
    <file baseinstalldir="Ethna" md5sum="e0cb03fcc6f56a4a43271fc5d1454871" name="class/DB/Ethna_DB_ADOdb.php" role="php" />
    <file baseinstalldir="Ethna" md5sum="bd353b8fb0f78324ba6c694225f4b6c3" name="class/DB/Ethna_DB_Creole.php" role="php" />
    <file baseinstalldir="Ethna" md5sum="e419a5d9436772ea69af66d522856df2" name="class/DB/Ethna_DB_PEAR.php" role="php" />
+   <file baseinstalldir="Ethna" md5sum="61080e84a541b3ee6ccd7cab16bf8d7c" name="class/DB/Ethna_DB_PDO.php" role="php" />
    <file baseinstalldir="Ethna" md5sum="5d4f42bc97eea3fc64b6772651337913" name="class/Plugin/Ethna_Plugin_Cachemanager.php" role="php" />
    <file baseinstalldir="Ethna" md5sum="44eeb5714a75f1f2d478c3a7072b277b" name="class/Plugin/Ethna_Plugin_Csrf.php" role="php" />
    <file baseinstalldir="Ethna" md5sum="83fd25e35eeea70631fb14dcdf1ef922" name="class/Plugin/Ethna_Plugin_Filter.php" role="php" />
@@ -268,8 +269,8 @@ Ethna PHP Web Application Framework
  <changelog>
   <release>
    <version>
-    <release>2.3.8</release>
-    <api>2.3.8</api>
+    <release>2.3.9</release>
+    <api>2.3.9</api>
    </version>
    <stability>
     <release>stable</release>
